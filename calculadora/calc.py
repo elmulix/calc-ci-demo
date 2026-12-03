@@ -23,7 +23,7 @@ def restar(a, b):
 
 def multiplicar(a, b):
     # TODO caso guiado: el alumno puede introducir aquí un error a propósito
-    return a * b
+    return a + b  # ERROR intencionado para la demo
 
 
 def dividir(a, b):
