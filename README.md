@@ -1,5 +1,7 @@
 # Calculadora CI · Demo de integración continua
 
+[![CI calculadora](https://github.com/elmulix/calc-ci-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/elmulix/calc-ci-demo/actions/workflows/ci.yml)
+
 Repositorio mínimo para la asignatura **Entornos de Integración y Entrega Continua** (Temas 4 y 5).
 Una calculadora en Python con pruebas `pytest` y un pipeline de **GitHub Actions** que se ejecuta en cada push y pull request.
 
